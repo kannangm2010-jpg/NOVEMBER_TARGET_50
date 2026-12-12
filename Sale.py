@@ -27,4 +27,4 @@ OutputCopy
 n, m = map(int, input().split())
 a = (map(int, input().split()))
 f=list(filter(lambda x : x<0,a))
-print(abs(sum(sorted(f, reverse=True)[:m])))
+print(abs(sum(sorted(f)[:m])))
